@@ -1,0 +1,5 @@
+[
+  { "name": "bug", "color": "d73a4a", "description": "哪里坏了" },
+  { "name": "enhancement", "color": "a2eeef", "description": "新功能或改进" },
+  { "name": "urgent", "color": "d93f0b", "description": "急事" }
+]
